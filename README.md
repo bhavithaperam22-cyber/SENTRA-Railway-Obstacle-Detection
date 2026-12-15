@@ -17,8 +17,8 @@ In this offline example, the detector found two objects. The track filter classi
 
 | Prototype setup | Live distance display |
 | --- | --- |
-| ![Camera and LiDAR mounted on the tabletop prototype](results/WhatsApp%20Image%202026-09-02%20at%205.59.19%20PM%20%281%29.jpeg) | ![Camera feed with a central marker and a LiDAR proximity status](results/WhatsApp%20Image%202026-09-02%20at%205.59.20%20PM.jpeg) |
-| The Jetson Nano receives video from a USB camera and distance readings from a Benewake LiDAR over UART. | A fixed rectangle marks the centre of the frame. The displayed status changes with the LiDAR reading. |
+| ![Camera and LiDAR mounted on the tabletop prototype](results/WhatsApp%20Image%202026-09-02%20at%205.59.19%20PM%20%281%29.jpeg) | 
+| The Jetson Nano receives video from a USB camera and distance readings from a Benewake LiDAR over UART. |
 
 The live display and the offline detection experiment run separately. The rectangle stays in place as the scene changes. The prototype still needs to establish which detected object, if any, corresponds to each distance reading.
 
