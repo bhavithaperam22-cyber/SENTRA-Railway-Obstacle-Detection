@@ -13,16 +13,6 @@ In this offline example, the detector found two objects. The track filter classi
 
 [Inspect the filtering code](src/final_integration.py) · [Explore the notebooks](AI_trained_models/) · [View all results](results/)
 
-## Hardware demonstration
-
-| Prototype setup | Live distance display |
-| --- | --- |
-| ![Camera and LiDAR mounted on the tabletop prototype](results/WhatsApp%20Image%202026-09-02%20at%205.59.19%20PM%20%281%29.jpeg) | 
-| The Jetson Nano receives video from a USB camera and distance readings from a Benewake LiDAR over UART. |
-
-The live display and the offline detection experiment run separately. The rectangle stays in place as the scene changes. The prototype still needs to establish which detected object, if any, corresponds to each distance reading.
-
-> **Research prototype.** The display thresholds are for a tabletop demonstration. SENTRA has not been validated on operational railways and must not be used for train control or safety decisions.
 
 ## How the experiments work
 
