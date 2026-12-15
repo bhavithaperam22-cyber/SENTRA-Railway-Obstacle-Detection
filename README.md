@@ -11,7 +11,7 @@ A person beside a railway line and a person standing between the rails can both 
 
 In this offline example, the detector found two objects. The track filter classified one as on track. This single example illustrates how the filter works. Measuring how often it misses obstacles or raises false alarms requires a larger set of labelled scenes.
 
-[Inspect the filtering code](src/final_integration.py) · [Explore the notebooks](AI_trained_models/) · [View all results](results/)
+[Inspect the filtering code](src/final_integration.py) · [Explore the notebooks](notebooks/) · [View all results](results/)
 
 
 ## How the experiments work
@@ -39,7 +39,7 @@ The **ego-path** is the track the train is expected to follow. The offline scrip
 
 | Goal | Start here |
 | --- | --- |
-| Review obstacle detection and path estimation | [Training and experiment notebooks](AI_trained_models/) |
+| Review obstacle detection and path estimation | [Training and experiment notebooks](notebooks/) |
 | Inspect the track filter | [final_integration.py](src/final_integration.py) |
 | Check the USB camera feed | [live_camera.py](src/live_camera.py) |
 | Read LiDAR measurements | [lidar.py](src/lidar.py) |
